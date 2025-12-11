@@ -1,0 +1,24 @@
+{
+  "name": "stash-monolith",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd src/client && npm install && npm run build",
+    "build:server": "cd src/server && npm install && npm run build",
+    "start": "cd src/server && npm start",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd src/server && npm run dev",
+    "dev:client": "cd src/client && npm run dev",
+    "postinstall": "npm run install:all && npx prisma generate",
+    "install:all": "cd src/client && npm install && cd ../server && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "prisma": "^5.10.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0"
+  }
+}

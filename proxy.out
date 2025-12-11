@@ -1,0 +1,18 @@
+nohup: ignoring input
+2025/12/11 06:13:48 Authorizing with OAuth2 token
+2025/12/11 06:13:49 [agentdev-470303:us-central1:stash2-db-instance] Listening on 127.0.0.1:5433
+2025/12/11 06:13:49 The proxy has started successfully and is ready for new connections!
+2025/12/11 06:14:13 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:40544
+2025/12/11 06:14:22 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:57348
+2025/12/11 06:16:09 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
+2025/12/11 06:16:09 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
+2025/12/11 06:16:50 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:45014
+2025/12/11 06:17:00 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:34484
+2025/12/11 06:18:53 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
+2025/12/11 06:18:53 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
+2025/12/11 06:19:28 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:46934
+2025/12/11 06:19:50 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:36562
+2025/12/11 06:21:21 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:46492
+2025/12/11 06:28:44 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
+2025/12/11 06:28:44 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
+2025/12/11 06:28:44 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
